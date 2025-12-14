@@ -1,0 +1,8 @@
+----- Chat History Cleared -----
+
+You: who are you
+Bot: I'm a Python Chatbot created by you!
+
+You: Tell me a fun fact
+Bot: Fun fact: Python was named after 'Monty Python', not the snake!
+
